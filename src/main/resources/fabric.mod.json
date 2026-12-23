@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "mymod",
+  "version": "${version}",
+  "name": "My Mod",
+  "description": "A summonable fly whose movement is driven by a decimated MaleCNS connectome LIF simulation.",
+  "authors": ["Example"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.mymod.MyMod"],
+    "client": ["com.example.mymod.client.MyModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
