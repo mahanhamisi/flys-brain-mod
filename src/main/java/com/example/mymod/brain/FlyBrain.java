@@ -41,7 +41,7 @@ public final class FlyBrain {
     private static final float EMA_DECAY = (float) Math.exp(-DT_MS / EMA_TAU_MS);
     private static final float EMA_IMPULSE = (1.0f - EMA_DECAY) * (1000.0f / (float) DT_MS);
 
-    private final Random random = new Random(1L);
+    private Random random = new Random(1L);
 
     private volatile boolean loaded;
     private volatile boolean loading;
@@ -197,7 +197,11 @@ public final class FlyBrain {
         if (!loaded) {
             return;
         }
-        Arrays.fill(membrane, REST_MV);
+        random = new Random(1L);
+        int count = membrane.length;
+        for (int i = 0; i < count; i++) {
+            membrane[i] = REST_MV + (random.nextFloat() - 0.5f) * 0.01f;
+        }
         Arrays.fill(refractory, (byte) 0);
         Arrays.fill(pspCurrent, 0.0f);
         Arrays.fill(pspNext, 0.0f);
