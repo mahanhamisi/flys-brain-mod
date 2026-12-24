@@ -21,7 +21,7 @@ public final class FlyBrain {
     public static final float REST_MV = -52.0f;
     public static final float THRESHOLD_MV = -45.0f;
     public static final float TAU_MS = 20.0f;
-    public static final int REFRACTORY_STEPS = 1;
+    public static final int REFRACTORY_STEPS = 50;
     public static final int MAX_PROPAGATED_SPIKES_PER_STEP = 50000;
     public static final float EMA_TAU_MS = 80.0f;
 
